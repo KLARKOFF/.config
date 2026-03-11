@@ -1,0 +1,19 @@
+set selection-clipboard clipboard
+
+set pages-per-row 1
+set zoom-min 5
+set scroll-step 100
+set scroll-full-overlap 0.01
+set scroll-page-aware "true"
+set smooth-scroll "true"
+
+# UI
+
+set recolor false # I love white
+
+set font 'monospace normal 12'
+set guioptions ""
+set statusbar-bg "#a151d3"
+set statusbar-fg "#ffffff"
+
+map <C-t> exec "mytranslate"

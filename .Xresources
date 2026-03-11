@@ -1,0 +1,54 @@
+st.cursorColor: white
+
+st.font: JetBrainsMono NF:size=12
+dwm.font: JetBrainsMono NF Semibold:size=10
+dwm.dmenufont: JetBrainsMono NF Semibold:size=12
+
+dwm.normbordercolor: #0d1120
+dwm.selbordercolor:  #f2f3f7    
+
+*.normfgcolor: #f2f3f7
+*.normbgcolor: #0d1120
+*.selfgcolor: #f2f3f7
+*.selbgcolor: #7467ac
+
+*foreground:        #f2f3f7
+*background:        #0d1120
+*.foreground:       #f2f3f7
+*.background:       #0d1120
+
+*.color0: #0d1120
+*color0:  #0d1120
+*.color1: #4F5092
+*color1:  #4F5092
+*.color2: #675C9E
+*color2:  #675C9E
+*.color3: #7467AC
+*color3:  #7467AC
+*.color4: #92759B
+*color4:  #92759B
+*.color5: #8A72B3
+*color5:  #8A72B3
+*.color6: #8B7BC2
+*color6:  #8B7BC2
+*.color7: #f2f3f7
+*color7:  #f2f3f7
+*.color8: #5d6171
+*color8:  #5d6171
+*.color9: #4F5092
+*color9:  #4F5092
+*.color10: #675C9E
+*color10:  #675C9E
+*.color11: #7467AC
+*color11:  #7467AC
+*.color12: #92759B
+*color12:  #92759B
+*.color13: #8A72B3
+*color13:  #8A72B3
+*.color14: #8B7BC2
+*color14:  #8B7BC2
+*.color15: #f2f3f7
+*color15:  #f2f3f7
+
+*.color66: #0d1120
+*color66:  #0d1120
